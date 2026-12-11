@@ -1,0 +1,6 @@
+{
+  "name": "YieldLens",
+  "description": "Estimate creator revenue earned by videos and posts across YouTube, Instagram, TikTok, X, and Facebook.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
